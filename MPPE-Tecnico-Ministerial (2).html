@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Guia informativo independente sobre o concurso MPPE para Técnico Ministerial — Área Administrativa: situação, cargo, remuneração, jornada, matérias e fontes oficiais.">
+<title>MPPE · Técnico Ministerial — Guia do concurso 2026/2027</title>
+<style>
+:root{
+  color-scheme: light;
+  --bg:#f6f8fb;
+  --surface:#ffffff;
+  --surface-soft:#f8fafc;
+  --ink:#17212f;
+  --muted:#5f6b7a;
+  --subtle:#8290a2;
+  --line:#e2e8f0;
+  --blue:#175cd3;
+  --blue-dark:#1849a9;
+  --blue-soft:#eff6ff;
+  --green:#16804a;
+  --green-soft:#ecfdf3;
+  --amber:#a15c07;
+  --amber-soft:#fffaeb;
+  --red:#b42318;
+  --red-soft:#fef3f2;
+  --radius:14px;
+  --shadow:0 2px 8px rgba(16,24,40,.045),0 1px 2px rgba(16,24,40,.035);
+  --max:1160px;
+  --font:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--font);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:#dbeafe;color:#123b7a}
+a{color:var(--blue);text-underline-offset:3px}
+a:hover{color:var(--blue-dark)}
+button,input{font:inherit}
+button{cursor:pointer}
+[hidden]{display:none!important}
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:1000;padding:10px 14px;background:#fff;border:1px solid var(--line);border-radius:8px}
+.skip-link:focus{left:12px}
+.reading-progress{position:fixed;inset:0 0 auto;height:3px;background:transparent;z-index:100}
+.reading-progress span{display:block;height:100%;width:0;background:var(--blue);transition:width .08s linear}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.header-inner{width:min(var(--max),calc(100% - 48px));min-height:68px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{display:flex;align-items:center;gap:11px;min-width:max-content;text-decoration:none;color:var(--ink)}
+.brand-mark{width:38px;height:38px;display:grid;place-items:center;border-radius:10px;background:var(--blue);color:white;font-size:18px;font-weight:800;letter-spacing:-.06em}
+.brand-text strong{display:block;font-size:13px;line-height:1.25;font-weight:750;letter-spacing:-.02em}
+.brand-text small{display:block;margin-top:3px;color:var(--muted);font-size:10px;line-height:1.3}
+.main-nav{display:flex;align-items:center;gap:clamp(12px,1.8vw,23px);overflow-x:auto;scrollbar-width:none}
+.main-nav::-webkit-scrollbar{display:none}
+.main-nav a{white-space:nowrap;text-decoration:none;color:#536174;font-size:11px;font-weight:650;transition:color .15s}
+.main-nav a:hover,.main-nav a.active{color:var(--blue)}
+.header-actions{display:none!important}
+.wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
+.hero{background:linear-gradient(180deg,#eff6ff 0%,#f7faff 100%);border-bottom:1px solid #dbeafe;color:var(--ink);position:relative;overflow:hidden}
+.hero:before,.hero:after{display:none!important}
+.hero-inner{width:min(var(--max),calc(100% - 48px));margin:auto;padding:64px 0 36px;display:block}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;margin:0 0 15px;padding:6px 10px;border:1px solid #bfdbfe;border-radius:999px;background:rgba(255,255,255,.72);color:#1d4ed8;font-size:10px;font-weight:750;letter-spacing:.045em;text-transform:uppercase}
+.eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:#3b82f6}
+.hero h1{margin:0;color:#101828;font-size:clamp(40px,5.3vw,66px);font-weight:780;line-height:1.04;letter-spacing:-.055em;max-width:850px}
+.hero h1 em{display:inline;color:var(--blue);font-style:normal;font-weight:780}
+.hero-description{max-width:760px;margin:18px 0 0;color:#475467;font-size:16px;line-height:1.75}
+.hero-foot{display:flex;flex-wrap:wrap;gap:10px 25px;margin-top:25px;color:#536174;font-size:12px}
+.hero-foot span{display:flex;align-items:center;gap:6px}
+.hero-foot b{color:#344054;font-weight:700}
+.hero-panel{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:12px 16px;max-width:850px;margin:30px 0 0;padding:17px 19px;border:1px solid #bfdbfe;border-radius:12px;background:rgba(255,255,255,.84)}
+.panel-label{grid-column:1/-1;color:#175cd3;font-size:9px;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
+.panel-state{grid-column:2;grid-row:2;margin:0;font-size:15px;line-height:1.35;font-weight:750;letter-spacing:-.02em}
+.panel-note{grid-column:2;margin:-5px 0 0;color:var(--muted);font-size:12px;line-height:1.55}
+.state-line{grid-column:1;grid-row:2 / span 2;display:flex;align-items:center;gap:8px;color:var(--green);font-size:10px;font-weight:750;max-width:130px}
+.state-dot{width:9px;height:9px;flex:0 0 9px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 4px #dcfce7}
+.stats-band{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{width:min(var(--max),calc(100% - 48px));margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:19px 0}
+.stat{position:relative;padding:7px 25px 7px 20px;border-right:1px solid var(--line)}
+.stat:first-child{padding-left:0}
+.stat:last-child{border-right:0}
+.stat-label{display:block;color:var(--muted);font-size:10px;font-weight:700;letter-spacing:.045em;text-transform:uppercase}
+.stat-value{display:block;margin-top:5px;color:#175cd3;font-size:clamp(23px,2.5vw,32px);font-weight:760;letter-spacing:-.045em;line-height:1.18}
+.stat-detail{display:block;margin-top:4px;color:var(--subtle);font-size:10px;line-height:1.4}
+main{padding-bottom:0}
+.section{padding:66px 0;border-bottom:1px solid var(--line);scroll-margin-top:84px}
+.section--white{background:#fff}
+.section--alt{background:var(--bg)}
+.section-head{display:block;margin:0 0 28px;max-width:900px}
+.section-index{display:inline-flex;align-items:center;margin-bottom:9px;color:var(--blue);font-size:10px;letter-spacing:.06em;font-weight:800;text-transform:uppercase}
+.section-index:after{content:"";width:24px;height:1px;margin-left:9px;background:#93c5fd}
+.section-title{margin:0;color:#101828;font-size:clamp(29px,3.7vw,42px);font-weight:760;line-height:1.16;letter-spacing:-.045em;max-width:850px}
+.section-intro{max-width:810px;margin:12px 0 0;color:var(--muted);font-size:14px;line-height:1.75}
+.verify-note{display:inline-flex;align-items:center;gap:7px;margin-top:13px;color:#667085;font-size:10px;font-weight:650}
+.verify-note:before{content:"";width:7px;height:7px;border-radius:50%;background:#16a34a}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:5px 9px;border-radius:999px;font-size:9px;font-weight:750;letter-spacing:.035em;text-transform:uppercase}
+.pill--confirmed{background:var(--green-soft);color:var(--green)}
+.pill--pending{background:var(--amber-soft);color:var(--amber)}
+.pill--neutral{background:#f2f4f7;color:#475467}
+.status-feature{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;padding:21px 23px;margin-bottom:26px;border:1px solid #abefc6;border-left:4px solid #16a34a;border-radius:12px;background:#f0fdf4}
+.status-feature small{display:block;color:#15803d;font-size:9px;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
+.status-feature h3{margin:6px 0 5px;color:#14532d;font-size:20px;font-weight:750;letter-spacing:-.025em}
+.status-feature p{max-width:760px;margin:0;color:#475467;font-size:12px;line-height:1.65}
+.timeline{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:0;border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.timeline-step{position:relative;min-height:118px;padding:18px 14px 16px;border-right:1px solid var(--line)}
+.timeline-step:last-child{border-right:0}
+.timeline-step:before{content:"";display:block;width:9px;height:9px;margin-bottom:15px;border-radius:50%;background:#f59e0b;box-shadow:0 0 0 4px #fffaeb}
+.timeline-step.is-done:before{background:#16a34a;box-shadow:0 0 0 4px #dcfce7}
+.timeline-number{display:block;margin-bottom:6px;color:#98a2b3;font-size:9px;letter-spacing:.07em;font-weight:800}
+.timeline-step strong{display:block;color:#344054;font-size:11px;line-height:1.4}
+.timeline-step small{display:block;margin-top:7px;color:var(--muted);font-size:10px}
+.callout{margin-top:18px;padding:15px 18px;border:1px solid #fedf89;border-left:4px solid #f59e0b;border-radius:10px;background:#fffaeb;color:#69410a;font-size:12px;line-height:1.65}
+.cargo-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(290px,.7fr);gap:22px;align-items:stretch}
+.data-table{display:grid;grid-template-columns:1fr 1fr;margin:0;padding:7px 22px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.data-field{min-width:0;padding:14px 18px 14px 0;border-bottom:1px solid var(--line)}
+.data-field:nth-last-child(-n+2){border-bottom:0}
+.data-field dt{margin-bottom:5px;color:#667085;font-size:10px;font-weight:700}
+.data-field dd{margin:0;color:#182230;font-size:13px;font-weight:700;line-height:1.45}
+.data-field dd small{display:block;margin-top:4px;color:var(--muted);font-size:10px;font-weight:400;line-height:1.5}
+.legal-side{padding:23px;border:1px solid #dbeafe;border-radius:12px;background:#eff6ff}
+.legal-side h3{margin:0 0 7px;color:#1849a9;font-size:17px;font-weight:750}
+.legal-side>p{margin:0;color:#475467;font-size:11px;line-height:1.65}
+.legal-numbers{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:17px}
+.legal-number{min-height:88px;padding:14px;border:1px solid #bfdbfe;border-radius:10px;background:rgba(255,255,255,.8)}
+.legal-number strong{display:block;color:#175cd3;font-size:34px;font-weight:780;line-height:1}
+.legal-number span{display:block;margin-top:7px;color:#536174;font-size:10px;line-height:1.45}
+.legal-number--wide{grid-column:1/-1;min-height:0;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.legal-number--wide strong{font-size:32px}
+.legal-caveat{margin-top:14px!important;padding-top:13px;border-top:1px solid #bfdbfe}
+.salary-layout{display:grid;grid-template-columns:.78fr 1.22fr;gap:22px;align-items:stretch}
+.salary-lead{min-height:270px;display:flex;flex-direction:column;justify-content:space-between;padding:26px;border-radius:12px;background:#175cd3;color:#fff}
+.salary-lead:after{display:none}
+.salary-lead-label{color:#dbeafe;font-size:10px;font-weight:750;letter-spacing:.06em;text-transform:uppercase}
+.salary-lead strong{display:block;margin:21px 0 8px;font-size:clamp(36px,4.2vw,52px);font-weight:780;line-height:1.05;letter-spacing:-.055em}
+.salary-lead small{color:#dbeafe;font-size:11px}
+.salary-lead-bottom{padding-top:15px;border-top:1px solid rgba(255,255,255,.22);color:#dbeafe;font-size:10px;line-height:1.55}
+.salary-breakdown{padding:0 18px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.salary-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.salary-row:last-child{border-bottom:0}
+.salary-row span{display:block;color:#344054;font-size:12px;font-weight:700}
+.salary-row small{display:block;margin-top:4px;color:var(--muted);font-size:10px;line-height:1.5}
+.salary-row strong{color:#175cd3;font-size:21px;font-weight:760;letter-spacing:-.035em;white-space:nowrap}
+.salary-total{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;padding:16px 18px;border:1px solid #bfdbfe;border-radius:10px;background:#eff6ff}
+.salary-total span{color:#1849a9;font-size:10px;font-weight:750;letter-spacing:.035em;text-transform:uppercase}
+.salary-total strong{color:#1849a9;font-size:27px;font-weight:780;letter-spacing:-.04em}
+.salary-footnote{margin:11px 2px 0;color:var(--muted);font-size:10px;line-height:1.65}
+.benefit-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:19px}
+.benefit{padding:19px 20px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.benefit-label{color:var(--muted);font-size:9px;font-weight:750;letter-spacing:.06em;text-transform:uppercase}
+.benefit strong{display:block;margin:7px 0;color:#175cd3;font-size:28px;font-weight:780;letter-spacing:-.04em}
+.benefit p{margin:0;color:var(--muted);font-size:11px;line-height:1.65}
+.hours-panel{display:grid;grid-template-columns:auto minmax(0,1fr);gap:34px;align-items:center;padding:28px 30px;border:1px solid #bfdbfe;border-radius:12px;background:#eff6ff;color:var(--ink)}
+.hours-panel:after{display:none}
+.hours-big{display:flex;align-items:baseline;gap:13px;position:relative}
+.hours-big strong{color:#175cd3;font-size:clamp(64px,7vw,88px);font-weight:800;line-height:.95;letter-spacing:-.07em}
+.hours-big span{color:#475467;font-size:14px;font-weight:650}
+.hours-copy{max-width:560px;color:#475467;font-size:12px;line-height:1.75}
+.hours-copy strong{display:block;margin-bottom:6px;color:#1849a9;font-size:14px}
+.shift-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:13px}
+.shift-card{padding:16px 18px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.shift-card small{display:block;color:var(--muted);font-size:9px;font-weight:750;letter-spacing:.06em;text-transform:uppercase}
+.shift-card strong{display:block;margin:5px 0;color:#175cd3;font-size:24px;font-weight:760;letter-spacing:-.035em}
+.shift-card span{color:var(--muted);font-size:10px;line-height:1.5}
+.program-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:15px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:20px}
+.program-search{position:relative;flex:1 1 300px;max-width:440px}
+.program-search input{width:100%;height:44px;padding:0 14px 0 42px;border:1px solid #d0d5dd;border-radius:9px;background:#fff;color:var(--ink);outline:none;font-size:12px}
+.program-search input:focus{border-color:#84adff;box-shadow:0 0 0 3px #eff8ff}
+.program-search svg{position:absolute;left:14px;top:14px;color:var(--muted)}
+.program-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.filter-button,.expand-button{padding:9px 12px;border:1px solid #d0d5dd;border-radius:8px;background:#fff;color:#475467;font-size:10px;font-weight:700;transition:background .15s,border-color .15s,color .15s}
+.filter-button:hover,.expand-button:hover{border-color:#84adff;color:#1849a9}
+.filter-button[aria-pressed="true"]{border-color:#175cd3;background:#175cd3;color:#fff}
+.expand-button{color:#175cd3}
+.program-meta{display:flex;justify-content:space-between;gap:10px;margin:-7px 0 15px;color:var(--muted);font-size:10px}
+.legend{display:flex;gap:10px 20px;flex-wrap:wrap;margin-bottom:17px}
+.legend span{display:inline-flex;align-items:center;gap:7px;color:var(--muted);font-size:10px}
+.legend i{display:block;width:8px;height:8px;border-radius:50%;background:#175cd3}
+.legend span:last-child i{background:#d97706}
+.program-group{margin-top:27px}
+.program-group-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.program-group-head span{padding:4px 8px;border-radius:5px;background:#eff6ff;color:#175cd3;font-size:9px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.program-group-head h3{margin:0;color:#182230;font-size:19px;font-weight:760;letter-spacing:-.025em}
+.program-group-head:after{content:"";height:1px;flex:1;background:var(--line)}
+.subject-list{display:grid;gap:9px}
+.subject{border:1px solid var(--line);border-radius:11px;background:#fff;overflow:hidden;transition:border-color .15s,box-shadow .15s}
+.subject:hover{border-color:#c4d7f5}
+.subject[open]{border-color:#b2ccf2;box-shadow:var(--shadow)}
+.subject summary{display:grid;grid-template-columns:40px minmax(0,1fr) auto 22px;align-items:center;gap:12px;min-height:68px;padding:11px 17px;list-style:none;cursor:pointer}
+.subject summary::-webkit-details-marker{display:none}
+.subject-index{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:#eff6ff;color:#175cd3;font-size:12px;font-weight:800}
+.subject-summary strong{display:block;color:#182230;font-size:13px;font-weight:750;line-height:1.35}
+.subject-summary small{display:block;margin-top:3px;color:var(--muted);font-size:10px}
+.subject-count{color:#667085;font-size:9px;font-weight:650}
+.subject-toggle{display:grid;place-items:center;width:22px;height:22px;border:1px solid var(--line);border-radius:6px;color:#667085;font-size:16px;line-height:1;transition:transform .15s,background .15s}
+.subject[open] .subject-toggle{transform:rotate(45deg);border-color:#175cd3;background:#eff6ff;color:#175cd3}
+.subject-body{padding:0 20px 21px 69px;border-top:1px solid var(--line)}
+.topic-group{padding-top:18px}
+.topic-group--suggest{margin-top:13px;padding:15px 16px 17px;border:1px solid #fedf89;border-radius:9px;background:#fffcf5}
+.topic-group__head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.topic-group h4{margin:0;color:#344054;font-size:11px;font-weight:750}
+.topic-label{font-size:8px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.topic-label--reference{color:#175cd3}
+.topic-label--suggest{color:#a15c07}
+.topic-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:30px;row-gap:6px;margin:0;padding-left:18px}
+.topic-list li{padding-left:2px;color:#536174;font-size:11px;line-height:1.55;break-inside:avoid}
+.topic-list li::marker{color:#84adff}
+.subject-note{margin:15px 0 0;padding:12px 14px;border-left:3px solid #84adff;border-radius:0 8px 8px 0;background:#f8fafc;color:var(--muted);font-size:10px;line-height:1.65}
+.no-results{display:none;padding:26px;border:1px dashed #cbd5e1;border-radius:10px;background:#fff;text-align:center;color:var(--muted);font-size:12px}
+.sources-intro{max-width:790px;margin:-5px 0 22px;color:var(--muted);font-size:12px;line-height:1.75}
+.sources-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.source-item{display:grid;grid-template-columns:48px minmax(0,1fr);gap:13px;padding:16px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.source-code{display:grid;place-items:center;min-height:40px;border-radius:8px;background:#eff6ff;color:#175cd3;font-size:10px;font-weight:800;letter-spacing:-.02em;text-align:center}
+.source-copy h3{margin:0;color:#182230;font-size:12px;font-weight:750;line-height:1.4}
+.source-copy p{margin:5px 0 7px;color:var(--muted);font-size:10px;line-height:1.6}
+.source-copy a{color:#175cd3;font-size:10px;font-weight:750;text-decoration:none}
+.source-copy a:hover{text-decoration:underline}
+.comparative-note{margin-top:18px;padding:15px 17px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--muted);font-size:11px;line-height:1.7}
+.comparative-note strong{color:#344054}
+.footer{padding:27px 0;background:#fff;border-top:1px solid var(--line);color:var(--muted)}
+.footer-inner{width:min(var(--max),calc(100% - 48px));margin:auto;display:flex;justify-content:space-between;align-items:flex-start;gap:25px}
+.footer-brand{color:#182230;font-size:16px;font-weight:760;letter-spacing:-.025em}
+.footer p{max-width:620px;margin:6px 0 0;font-size:10px;line-height:1.65}
+.footer-meta{text-align:right;font-size:10px;line-height:1.8}
+.footer-meta strong{color:#344054}
+@media(max-width:980px){
+ .header-inner{width:calc(100% - 36px);flex-wrap:wrap;gap:0;padding-top:9px;padding-bottom:7px}
+ .main-nav{order:3;width:100%;padding:9px 0 2px}
+ .hero-inner{padding-top:48px}
+ .cargo-layout{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+ html{scroll-padding-top:112px}
+ .header-inner,.wrap,.hero-inner,.stats-grid,.footer-inner{width:calc(100% - 30px)}
+ .header-inner{min-height:0;padding-top:9px;padding-bottom:6px}
+ .brand-mark{width:34px;height:34px;border-radius:8px;font-size:16px}
+ .brand-text strong{font-size:11px}.brand-text small{font-size:9px}
+ .main-nav{gap:17px;padding:9px 0 2px}
+ .main-nav a{font-size:10px}
+ .hero-inner{padding:40px 0 25px}
+ .hero h1{font-size:clamp(39px,10.5vw,54px)}
+ .hero-description{font-size:13px;margin-top:13px}
+ .hero-foot{gap:9px 15px;margin-top:19px;font-size:10px}
+ .hero-panel{grid-template-columns:1fr;gap:7px;margin-top:20px;padding:14px}
+ .panel-label,.panel-state,.panel-note,.state-line{grid-column:auto;grid-row:auto}
+ .state-line{max-width:none;order:2}
+ .panel-state{font-size:14px}
+ .panel-note{margin:0;font-size:11px}
+ .stats-grid{grid-template-columns:1fr 1fr;padding:10px 0}
+ .stat{padding:13px 10px;border-right:0;border-bottom:1px solid var(--line)}
+ .stat:nth-child(odd){border-right:1px solid var(--line);padding-left:0}
+ .stat:nth-child(even){padding-right:0;padding-left:15px}
+ .stat:nth-last-child(-n+2){border-bottom:0}
+ .stat-value{font-size:25px}
+ .section{padding:46px 0}
+ .section-head{margin-bottom:22px}
+ .section-title{font-size:30px}
+ .section-intro{font-size:12px;line-height:1.7}
+ .status-feature{grid-template-columns:1fr;gap:10px;padding:16px}
+ .status-feature h3{font-size:17px}
+ .status-feature p{font-size:11px}
+ .timeline{grid-template-columns:1fr 1fr}
+ .timeline-step{min-height:100px;padding:13px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+ .timeline-step:nth-child(2n){border-right:0}
+ .timeline-step:nth-last-child(-n+2){border-bottom:0}
+ .timeline-step:before{margin-bottom:9px}
+ .timeline-step strong{font-size:10px}
+ .timeline-step small{font-size:9px}
+ .data-table{padding:4px 13px}
+ .data-field{padding:11px 8px 11px 0}
+ .data-field dd{font-size:11px}
+ .legal-side{padding:17px}
+ .legal-number{padding:11px;min-height:80px}
+ .legal-number strong{font-size:29px}
+ .salary-layout{grid-template-columns:1fr}
+ .salary-lead{min-height:200px;padding:20px}
+ .salary-lead strong{font-size:42px;margin:17px 0 7px}
+ .salary-breakdown{padding:0 14px}
+ .salary-row{gap:10px;padding:13px 0}
+ .salary-row strong{font-size:18px}
+ .salary-total{padding:13px 14px}
+ .salary-total strong{font-size:22px}
+ .benefit-row{grid-template-columns:1fr}
+ .hours-panel{grid-template-columns:1fr;gap:13px;padding:20px}
+ .hours-big strong{font-size:68px}
+ .hours-big span{font-size:12px}
+ .hours-copy{font-size:11px}
+ .shift-grid{grid-template-columns:1fr}
+ .program-toolbar{align-items:stretch}
+ .program-search{max-width:none;flex-basis:100%}
+ .program-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+ .filter-button,.expand-button{min-height:38px;padding:8px;font-size:9px}
+ .program-meta{font-size:9px}
+ .subject summary{grid-template-columns:32px minmax(0,1fr) 20px;gap:9px;padding:10px 12px;min-height:62px}
+ .subject-index{width:29px;height:29px;font-size:10px}
+ .subject-summary strong{font-size:11px}
+ .subject-count{display:none}
+ .subject-body{padding:0 12px 17px}
+ .topic-group__head{align-items:flex-start;flex-direction:column;gap:5px}
+ .topic-list{grid-template-columns:1fr;row-gap:5px}
+ .topic-list li{font-size:10px}
+ .topic-group--suggest{padding:12px}
+ .sources-grid{grid-template-columns:1fr}
+ .source-item{padding:13px;grid-template-columns:43px minmax(0,1fr)}
+ .source-code{min-height:38px;font-size:9px}
+ .footer-inner{display:block}
+ .footer-meta{text-align:left;margin-top:13px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+@media print{
+ .site-header,.reading-progress,.program-toolbar,.footer{display:none!important}
+ body,.section,.section--alt,.section--white{background:#fff!important;color:#111}
+ details.subject:not([open])>.subject-body{display:block}
+ .subject summary{cursor:default}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
+<div class="reading-progress" aria-hidden="true"><span id="readingBar"></span></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#topo" aria-label="MPPE Técnico Ministerial — início">
+      <span class="brand-mark" aria-hidden="true">M</span>
+      <span class="brand-text"><strong>MPPE · Técnico Ministerial</strong><small>Guia independente do concurso</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação da página"><a href="#panorama">Panorama</a><a href="#situacao">Situação</a><a href="#cargo">O cargo</a><a href="#remuneracao">Remuneração</a><a href="#jornada">Jornada</a><a href="#conteudo">Matérias</a><a href="#fontes">Fontes</a></nav>
+    
+  </div>
+</header>
+<main id="conteudo-principal">
+  <section class="hero" id="topo" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div class="hero-main">
+        <div class="eyebrow">Ministério Público de Pernambuco · Concurso 2026/2027</div>
+        <h1 id="hero-title">Técnico <em>Ministerial.</em></h1>
+        <p class="hero-description">Um guia público, claro e atualizado para entender o concurso do MPPE para a Área Administrativa: o que já se sabe, como funciona o cargo, quais são as referências de remuneração e o que estudar enquanto o edital não sai.</p>
+        <div class="hero-foot"><span><b>Área</b> Administrativa</span><span><b>Escolaridade</b> nível médio*</span><span><b>Data-base</b> 30 nov 2026</span></div>
+      </div>
+      <aside class="hero-panel" aria-label="Status do concurso">
+        <span class="panel-label">O concurso agora</span>
+        <div class="panel-state">Comissão formada. Edital ainda não publicado.</div>
+        <p class="panel-note">A preparação institucional avançou com a constituição da comissão organizadora. A definição da banca e o cronograma seguem sem confirmação oficial na data desta consulta.</p>
+        <div class="state-line"><i class="state-dot"></i> Pré-edital · informação conferida em 30/11/2026</div>
+      </aside>
+    </div>
+  </section>
+  <section class="stats-band" id="panorama" aria-label="Resumo do cargo">
+    <div class="stats-grid">
+      <div class="stat"><span class="stat-label">Jornada semanal</span><strong class="stat-value">30 horas</strong><span class="stat-detail">6 horas diárias como referência</span></div>
+      <div class="stat"><span class="stat-label">Vencimento inicial</span><strong class="stat-value">R$ 4.715,48</strong><span class="stat-detail">Classe A · Referência 01</span></div>
+      <div class="stat"><span class="stat-label">Último edital</span><strong class="stat-value">2018</strong><span class="stat-detail">Banca: Fundação Carlos Chagas</span></div>
+      <div class="stat"><span class="stat-label">Programa de referência</span><strong class="stat-value">11 matérias</strong><span class="stat-detail">Básicas e específicas</span></div>
+    </div>
+  </section>
+
+  <section class="section section--white" id="situacao">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-index">01 / Situação</div>
+        <div><h2 class="section-title">Em que etapa está o concurso?</h2><p class="section-intro">O novo concurso para Técnico e Analista Ministerial está em fase preparatória. A comissão foi instituída pela Procuradoria-Geral de Justiça; banca organizadora, edital, inscrições e prova ainda aguardam os atos oficiais correspondentes.</p><div class="verify-note">Verificação documental: 30 de novembro de 2026</div></div>
+      </div>
+      <div class="status-feature">
+        <div><small>Etapa confirmada</small><h3>Comissão organizadora constituída</h3><p>Portaria PGJ nº 2.940/2026, assinada em 28/08/2026 e publicada no Diário Oficial Eletrônico do MPPE em 31/08/2026. A comissão abrange os cargos de Técnico e Analista Ministerial.</p></div>
+        <span class="pill pill--confirmed">Concluída</span>
+      </div>
+      <div class="timeline" aria-label="Etapas do concurso">
+        <div class="timeline-step is-done"><span class="timeline-number">ETAPA 01</span><strong>Formação da comissão</strong><small>Concluída · ago/2026</small></div>
+        <div class="timeline-step"><span class="timeline-number">ETAPA 02</span><strong>Escolha da banca</strong><small>Pendente</small></div>
+        <div class="timeline-step"><span class="timeline-number">ETAPA 03</span><strong>Contratação da banca</strong><small>Pendente</small></div>
+        <div class="timeline-step"><span class="timeline-number">ETAPA 04</span><strong>Publicação do edital</strong><small>Aguardando</small></div>
+        <div class="timeline-step"><span class="timeline-number">ETAPA 05</span><strong>Período de inscrições</strong><small>Aguardando edital</small></div>
+        <div class="timeline-step"><span class="timeline-number">ETAPA 06</span><strong>Aplicação da prova</strong><small>Aguardando edital</small></div>
+      </div>
+      <div class="callout"><strong>Previsão não oficial:</strong> fevereiro a maio de 2027 foi uma janela estimada a partir do estágio de preparação. Não é prazo anunciado pelo MPPE e não deve ser tratada como data garantida.</div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="cargo">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-index">02 / O cargo</div>
+        <div><h2 class="section-title">O que é o cargo de Técnico Ministerial?</h2><p class="section-intro">O Técnico Ministerial integra o quadro de apoio técnico-administrativo do MPPE. Na Área Administrativa, as atividades de referência envolvem apoio a rotinas de pessoal, material, arquivo, atendimento, controle processual e outras tarefas administrativas, conforme a legislação e o edital.</p><div class="verify-note">Base legal e edital anterior conferidos em 30/11/2026</div></div>
+      </div>
+      <div class="cargo-layout">
+        <dl class="data-table">
+          <div class="data-field"><dt>Órgão</dt><dd>Ministério Público do Estado de Pernambuco</dd></div>
+          <div class="data-field"><dt>Cargo</dt><dd>Técnico Ministerial</dd></div>
+          <div class="data-field"><dt>Área</dt><dd>Administrativa</dd></div>
+          <div class="data-field"><dt>Escolaridade de referência</dt><dd>Nível médio<small>Conforme edital de 2018; a exigência definitiva deve ser lida no próximo edital.</small></dd></div>
+          <div class="data-field"><dt>Jornada semanal</dt><dd>30 horas</dd></div>
+          <div class="data-field"><dt>Último concurso</dt><dd>2018</dd></div>
+          <div class="data-field"><dt>Última organizadora</dt><dd>Fundação Carlos Chagas (FCC)</dd></div>
+          <div class="data-field"><dt>Nova banca</dt><dd>Ainda não confirmada</dd></div>
+        </dl>
+        <aside class="legal-side">
+          <h3>Ampliação do quadro</h3>
+          <p>A Lei Estadual nº 19.275/2026 alterou o quantitativo de cargos do quadro permanente do MPPE.</p>
+          <div class="legal-numbers">
+            <div class="legal-number"><strong>25</strong><span>novos cargos de Técnico Ministerial</span></div>
+            <div class="legal-number"><strong>10</strong><span>novos cargos de Analista Ministerial</span></div>
+            <div class="legal-number legal-number--wide"><strong>475</strong><span>cargos de Técnico Ministerial previstos no quadro permanente após a alteração legal</span></div>
+          </div>
+          <p class="legal-caveat"><strong>Importante:</strong> a criação legal de 25 cargos não equivale, por si só, à oferta de 25 vagas imediatas no próximo edital. O quantitativo do concurso e eventual cadastro de reserva dependem de publicação oficial.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--white" id="remuneracao">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-index">03 / Remuneração</div>
+        <div><h2 class="section-title">Quanto ganha um Técnico Ministerial?</h2><p class="section-intro">A remuneração abaixo separa o vencimento básico das parcelas de auxílio. Os valores são referências de ingresso levantadas para a data-base da página; o pagamento efetivo depende das regras aplicáveis e da situação funcional.</p><div class="verify-note">Referências remuneratórias conferidas em 30/11/2026</div></div>
+      </div>
+      <div class="salary-layout">
+        <div class="salary-lead"><div><span class="salary-lead-label">Vencimento básico inicial</span><strong>R$ 4.715,48</strong><small>Classe A · Referência 01</small></div><div class="salary-lead-bottom">Valor-base do cargo. Não inclui auxílios ou outras parcelas.</div></div>
+        <div>
+          <div class="salary-breakdown">
+            <div class="salary-row"><div><span>Auxílio-alimentação</span><small>Valor mensal fixado pela Portaria PGJ nº 2.305/2026</small></div><strong>R$ 2.296,50</strong></div>
+            <div class="salary-row"><div><span>Auxílio-transporte</span><small>Valor de R$ 220,00 informado no levantamento; aplicação e valor individual dependem das regras vigentes.</small></div><strong>R$ 220,00*</strong></div>
+          </div>
+          <div class="salary-total"><span>Total mensal estimado*</span><strong>R$ 7.231,98</strong></div>
+          <p class="salary-footnote">* Soma aritmética do vencimento básico com os valores de alimentação e transporte considerados. Como o valor de transporte não foi confirmado como parcela fixa universal para todos os servidores, o total deve ser lido como estimativa condicional, antes dos descontos. Não é o vencimento básico nem remuneração salarial em sentido estrito.</p>
+        </div>
+      </div>
+      <div class="benefit-row">
+        <article class="benefit"><span class="benefit-label">Assistência à saúde · reembolso</span><strong>Até R$ 946,86</strong><p>Limite da faixa inicial de reembolso por remuneração, conforme tabela da Resolução PGJ nº 13/2026. O valor depende das faixas etária e remuneratória e das despesas elegíveis comprovadas; não é pagamento fixo nem deve ser somado automaticamente ao salário.</p></article>
+        <article class="benefit"><span class="benefit-label">Valor líquido</span><strong>Varia por pessoa</strong><p>O líquido depende de contribuição previdenciária, IRRF, dependentes, benefícios e demais parcelas individuais. Esta página não realiza simulação salarial. Consulte o contracheque e a regulamentação vigentes.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="jornada">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-index">04 / Jornada</div>
+        <div><h2 class="section-title">Uma jornada de 30 horas semanais</h2><p class="section-intro">A Lei nº 12.956/2005 estabelece 30 horas semanais para os servidores do Ministério Público. A regulamentação interna descreve seis horas diárias, preferencialmente de segunda a sexta-feira, em um único período.</p><div class="verify-note">Lei e regra interna consultadas em 30/11/2026</div></div>
+      </div>
+      <div class="hours-panel">
+        <div class="hours-big"><strong>30h</strong><span>por semana</span></div>
+        <div class="hours-copy"><strong>6 horas por dia · segunda a sexta-feira</strong>A carga diária é uma referência normativa. A organização concreta do expediente pode variar conforme a unidade, o turno de funcionamento e as autorizações internas aplicáveis.</div>
+      </div>
+      <div class="shift-grid">
+        <div class="shift-card"><small>Turno de referência</small><strong>8h às 14h</strong><span>Preferencial em unidades com expediente forense pela manhã.</span></div>
+        <div class="shift-card"><small>Turno preferencial geral</small><strong>12h às 18h</strong><span>Horário preferencial indicado na regra interna consultada.</span></div>
+      </div>
+      <div class="callout"><strong>Observação:</strong> os turnos são referências de organização institucional, não uma garantia de escolha individual. O horário efetivo depende da unidade de lotação e da regulamentação interna vigente.</div>
+    </div>
+  </section>
+
+  <section class="section section--white" id="conteudo">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-index">05 / Conteúdo</div>
+        <div><h2 class="section-title">O que estudar para o MPPE?</h2><p class="section-intro">Uma visão organizada das disciplinas e dos assuntos de referência para Técnico Ministerial — Área Administrativa. O material combina o edital anterior e tópicos complementares sugeridos para o pré-edital. O próximo edital poderá alterar disciplinas, legislação, tópicos e critérios de avaliação.</p><div class="verify-note">Programa de referência revisado em 30/11/2026</div></div>
+      </div>
+      <div class="legend"><span><i></i>Referência do edital de 2018 ou do levantamento histórico</span><span><i></i>Complemento recomendado — não confirmado em edital</span></div>
+      <div class="program-toolbar">
+        <label class="program-search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg><input type="search" id="subjectSearch" placeholder="Buscar matéria ou assunto…" aria-label="Buscar matéria ou assunto"></label>
+        <div class="program-actions" role="group" aria-label="Filtrar matérias"><button class="filter-button" data-filter="all" aria-pressed="true" type="button">Todas (11)</button><button class="filter-button" data-filter="basic" aria-pressed="false" type="button">Básicas (4)</button><button class="filter-button" data-filter="specific" aria-pressed="false" type="button">Específicas (7)</button><button class="expand-button" id="expandAll" type="button">Expandir todas</button></div>
+      </div>
+      <div class="program-meta"><span id="resultCount">11 disciplinas</span><span>Abra uma matéria para consultar os tópicos</span></div>
+      <div class="program-group" id="basicGroup"><div class="program-group-head"><span>Parte I</span><h3>Conhecimentos básicos</h3></div><div class="subject-list"><details class="subject basic" data-kind="basic" id="disciplina-1">
+      <summary>
+        <span class="subject-index">01</span>
+        <span class="subject-summary"><strong>Língua Portuguesa</strong><small>Conhecimentos básicos</small></span>
+        <span class="subject-count">24 tópicos</span>
+        <span class="subject-toggle" aria-hidden="true">+</span>
+      </summary>
+      <div class="subject-body"><section class="topic-group ">
+          <div class="topic-group__head"><h4>Conteúdo de referência — edital de 2018</h4><span class="topic-label topic-label--reference">Referência de conteúdo</span></div>
+          <ul class="topic-list"><li>Ortografia oficial</li><li>Acentuação gráfica</li><li>Homônimos e parônimos</li><li>Flexão nominal e verbal</li><li>Pronomes</li><li>Formas de tratamento</li><li>Colocação pronominal</li><li>Advérbios</li><li>Conjunções coordenativas e subordinativas</li><li>Tempos e modos verbais</li><li>Vozes do verbo</li><li>Concordância nominal e verbal</li><li>Regência nominal e verbal</li><li>Crase</li><li>Pontuação</li><li>Redação e reconhecimento de frases corretas e incorretas</li><li>Interpretação e compreensão de textos</li></ul>
+        </section><section class="topic-group topic-group--suggest">
+          <div class="topic-group__head"><h4>Complementos recomendados para o pré-edital</h4><span class="topic-label topic-label--suggest">Complemento sugerido</span></div>
+          <ul class="topic-list"><li>Coesão e coerência</li><li>Reescrita de frases</li><li>Semântica</li><li>Gêneros textuais</li><li>Variação linguística</li><li>Formação de palavras</li><li>Paralelismo</li></ul>
+        </section></div>
+    </details><details class="subject basic" data-kind="basic" id="disciplina-2">
+      <summary>
+        <span class="subject-index">02</span>
+        <span class="subject-summary"><strong>Matemática e Raciocínio Lógico</strong><small>Conhecimentos básicos</small></span>
+        <span class="subject-count">27 tópicos</span>
+        <span class="subject-toggle" aria-hidden="true">+</span>
+      </summary>
+      <div class="subject-body"><section class="topic-group ">
+          <div class="topic-group__head"><h4>Conteúdo de referência — edital de 2018</h4><span class="topic-label topic-label--reference">Referência de conteúdo</span></div>
+          <ul class="topic-list"><li>Conjuntos numéricos</li><li>Números racionais e reais</li><li>Operações matemáticas</li><li>Frações</li><li>Números decimais</li><li>Razão e proporção</li><li>Divisão proporcional</li><li>Regra de três simples e composta</li><li>Porcentagem</li><li>Juros simples e compostos</li><li>Relações lógicas</li><li>Dedução de informações</li><li>Raciocínio verbal</li><li>Raciocínio matemático</li><li>Raciocínio sequencial</li><li>Orientação espacial e temporal</li><li>Formação de conceitos</li><li>Discriminação de elementos</li></ul>
+        </section><section class="topic-group topic-group--suggest">
+          <div class="topic-group__head"><h4>Complementos recomendados para o pré-edital</h4><span class="topic-label topic-label--suggest">Complemento sugerido</span></div>
+          <ul class="topic-list"><li>Proposições</li><li>Conectivos lógicos</li><li>Tabelas-verdade</li><li>Equivalências lógicas</li><li>Negações</li><li>Diagramas lógicos</li><li>Probabilidade</li><li>Análise de gráficos e tabelas</li><li>Média, moda e mediana</li></ul>
+        </section></div>
+    </details><details class="subject basic" data-kind="basic" id="disciplina-3">
+      <summary>
+        <span class="subject-index">03</span>
+        <span class="subject-summary"><strong>Noções de Informática</strong><small>Conhecimentos básicos</small></span>
+        <span class="subject-count">30 tópicos</span>
+        <span class="subject-toggle" aria-hidden="true">+</span>
+      </summary>
+      <div class="subject-body"><section class="topic-group ">
+          <div class="topic-group__head"><h4>Conteúdo de referência — edital de 2018</h4><span class="topic-label topic-label--reference">Referência de conteúdo</span></div>
+          <ul class="topic-list"><li>Microsoft Windows</li><li>Microsoft Word</li><li>Microsoft Excel</li><li>Microsoft PowerPoint</li><li>LibreOffice Writer</li><li>LibreOffice Calc</li><li>LibreOffice Impress</li><li>Ferramentas Google</li><li>E-mail</li><li>Agenda</li><li>Documentos</li><li>Planilhas</li><li>Apresentações</li><li>Navegadores de internet</li><li>Google Chrome</li><li>Mozilla Firefox</li><li>Vírus de computadores</li><li>Outros malwares</li><li>Antivírus</li><li>Hardware</li><li>Periféricos</li><li>Equipamentos de projeção</li><li>Software livre</li></ul>
+        </section><section class="topic-group topic-group--suggest">
+          <div class="topic-group__head"><h4>Complementos recomendados para o pré-edital</h4><span class="topic-label topic-label--suggest">Complemento sugerido</span></div>
+          <ul class="topic-list"><li>Segurança da informação</li><li>Backup</li><li>Armazenamento em nuvem</li><li>Phishing</li><li>Autenticação</li><li>Navegação segura</li><li>Conceitos básicos de redes</li></ul>
+        </section></div>
+    </details><details class="subject basic" data-kind="basic" id="disciplina-4">
+      <summary>
+        <span class="subject-index">04</span>
+        <span class="subject-summary"><strong>Legislação Aplicada ao MPPE</strong><small>Conhecimentos básicos</small></span>
+        <span class="subject-count">19 tópicos</span>
+        <span class="subject-toggle" aria-hidden="true">+</span>
+      </summary>
+      <div class="subject-body"><section class="topic-group ">
+          <div class="topic-group__head"><h4>Legislações de referência do edital anterior</h4><span class="topic-label topic-label--reference">Referência de conteúdo</span></div>
+          <ul class="topic-list"><li>Lei nº 8.625/1993 — Lei Orgânica Nacional do Ministério Público</li><li>Lei Complementar Estadual nº 12/1994 — Lei Orgânica do MPPE</li><li>Lei nº 12.956/2005 — Estrutura administrativa e carreira do MPPE</li><li>Lei nº 6.123/1968 — Estatuto dos Servidores Públicos Civis de Pernambuco</li></ul>
+        </section><section class="topic-group ">
+          <div class="topic-group__head"><h4>Assuntos para consulta</h4><span class="topic-label topic-label--reference">Referência de conteúdo</span></div>
+          <ul class="topic-list"><li>Organização do Ministério Público</li><li>Princípios institucionais</li><li>Autonomia funcional</li><li>Autonomia administrativa</li><li>Autonomia financeira</li><li>Funções institucionais</li><li>Órgãos de administração</li><li>Órgãos de execução</li><li>Organização do MPPE</li><li>Direitos e deveres dos servidores</li><li>Provimento</li><li>Vacância</li><li>Regime disciplinar</li><li>Estrutura administrativa</li><li>Carreira dos servidores</li></ul>
+        </section><p class="subject-note">Observação: Legislação institucional é o conjunto de normas que organiza o próprio Ministério Público e disciplina sua estrutura, suas atribuições e o funcionamento da carreira. Não é simplesmente estudar Direito Constitucional ou Administrativo.</p></div>
+    </details></div></div>
+      <div class="program-group" id="specificGroup"><div class="program-group-head"><span>Parte II</span><h3>Conhecimentos específicos</h3></div><div class="subject-list"><details class="subject specific" data-kind="specific" id="disciplina-5">
+      <summary>
+        <span class="subject-index">05</span>
+        <span class="subject-summary"><strong>Noções de Direito Constitucional</strong><small>Conhecimentos específicos</small></span>
+        <span class="subject-count">18 tópicos</span>
+        <span class="subject-toggle" aria-hidden="true">+</span>
+      </summary>
+      <div class="subject-body"><section class="topic-group ">
+          <div class="topic-group__head"><h4>Conteúdo de referência do levantamento</h4><span class="topic-label topic-label--reference">Referência de conteúdo</span></div>
+          <ul class="topic-list"><li>Princípios fundamentais</li><li>Direitos e garantias fundamentais</li><li>Direitos individuais e coletivos</li><li>Direitos sociais</li><li>Nacionalidade</li><li>Direitos políticos</li><li>Organização político-administrativa</li><li>União</li><li>Estados federados</li><li>Municípios</li><li>Administração pública</li><li>Servidores públicos</li><li>Organização do Poder Judiciário</li><li>Supremo Tribunal Federal</li><li>Superior Tribunal de Justiça</li><li>Justiça Eleitoral</li><li>Tribunais e juízes dos estados</li><li>Funções essenciais à Justiça</li></ul>
+        </section><p class="subject-note">Observação: Referências constitucionais indicadas para consulta: artigos 1º a 5º, 6º a 16, 18 a 31, 37 a 41, 92 a 126 e 127 a 135. O conteúdo efetivamente exigido dependerá do próximo edital.</p></div>
+    </details><details class="subject specific" data-kind="specific" id="disciplina-6">
+      <summary>
+        <span class="subject-index">06</span>
+        <span class="subject-summary"><strong>Noções de Direito Administrativo</strong><small>Conhecimentos específicos</small></span>
+        <span class="subject-count">46 tópicos</span>
+        <span class="subject-toggle" aria-hidden="true">+</span>
+      </summary>
+      <div class="subject-body"><section class="topic-group ">
+          <div class="topic-group__head"><h4>Conteúdo de referência do levantamento</h4><span class="topic-label topic-label--reference">Referência de conteúdo</span></div>
+          <ul class="topic-list"><li>Princípios da Administração Pública</li><li>Administração direta e indireta</li><li>Administração centralizada e descentralizada</li><li>Autarquias</li><li>Fundações</li><li>Empresas públicas</li><li>Sociedades de economia mista</li><li>Órgãos públicos</li><li>Poder normativo</li><li>Poder hierárquico</li><li>Poder disciplinar</li><li>Poder de polícia</li><li>Atos administrativos</li><li>Requisitos dos atos administrativos</li><li>Atributos</li><li>Classificação</li><li>Invalidação</li><li>Discricionariedade</li><li>Vinculação</li><li>Serviços públicos</li><li>Improbidade administrativa</li><li>Licitações</li><li>Contratos administrativos</li><li>Dispensa e inexigibilidade</li><li>Modalidades de licitação</li><li>Procedimentos</li><li>Formalização dos contratos</li><li>Alteração contratual</li><li>Execução e inexecução</li><li>Extinção e rescisão</li><li>Fiscalização</li><li>Sanções administrativas</li><li>Servidores públicos</li><li>Cargo, emprego e função</li><li>Provimento e vacância</li><li>Remoção</li><li>Redistribuição</li><li>Direitos e vantagens</li><li>Processo administrativo</li><li>Direitos e deveres dos administrados</li><li>Controle administrativo</li><li>Controle legislativo</li><li>Controle judicial</li><li>Responsabilidade civil do Estado</li><li>Parcerias com organizações da sociedade civil</li></ul>
+        </section><section class="topic-group topic-group--suggest">
+          <div class="topic-group__head"><h4>Atualização recomendada</h4><span class="topic-label topic-label--suggest">Complemento sugerido</span></div>
+          <ul class="topic-list"><li>Priorizar a Lei nº 14.133/2021 para licitações e contratos, verificando a legislação vigente e distinguindo-a das leis antigas citadas no edital de 2018.</li></ul>
+        </section></div>
+    </details><details class="subject specific" data-kind="specific" id="disciplina-7">
+      <summary>
+        <span class="subject-index">07</span>
+        <span class="subject-summary"><strong>Noções de Direito Civil</strong><small>Conhecimentos específicos</small></span>
+        <span class="subject-count">14 tópicos</span>
+        <span class="subject-toggle" aria-hidden="true">+</span>
+      </summary>
+      <div class="subject-body"><section class="topic-group ">
+          <div class="topic-group__head"><h4>Conteúdo de referência do levantamento</h4><span class="topic-label topic-label--reference">Referência de conteúdo</span></div>
+          <ul class="topic-list"><li>Pessoas naturais</li><li>Pessoas jurídicas de direito público</li><li>Pessoas jurídicas de direito privado</li><li>Domicílio</li><li>Fatos jurídicos</li><li>Requisitos de validade do negócio jurídico</li><li>Atos jurídicos lícitos</li><li>Atos ilícitos</li><li>Contratos: parte geral</li><li>Compra e venda</li><li>Doação</li><li>Mútuo</li><li>Comodato</li><li>Responsabilidade civil</li></ul>
+        </section></div>
+    </details><details class="subject specific" data-kind="specific" id="disciplina-8">
+      <summary>
+        <span class="subject-index">08</span>
+        <span class="subject-summary"><strong>Noções de Direito Processual Civil</strong><small>Conhecimentos específicos</small></span>
+        <span class="subject-count">30 tópicos</span>
+        <span class="subject-toggle" aria-hidden="true">+</span>
+      </summary>
+      <div class="subject-body"><section class="topic-group ">
+          <div class="topic-group__head"><h4>Conteúdo de referência do edital de 2018</h4><span class="topic-label topic-label--reference">Referência de conteúdo</span></div>
+          <ul class="topic-list"><li>Jurisdição</li><li>Ação</li><li>Capacidade processual</li><li>Deveres das partes</li><li>Responsabilidade por dano processual</li><li>Procuradores</li><li>Juiz</li><li>Auxiliares da Justiça</li><li>Escrivão</li><li>Chefe de Secretaria</li><li>Oficial de Justiça</li><li>Ministério Público</li><li>Atos processuais</li><li>Formação do processo</li><li>Suspensão do processo</li><li>Extinção do processo</li><li>Petição inicial</li><li>Contestação</li><li>Reconvenção</li><li>Revelia</li><li>Julgamento conforme o estado do processo</li><li>Provas</li><li>Audiência de conciliação e mediação</li><li>Audiência de instrução e julgamento</li><li>Sentença</li><li>Coisa julgada</li><li>Cumprimento de sentença</li><li>Execução em geral</li><li>Espécies de execução</li><li>Recursos</li></ul>
+        </section></div>
+    </details><details class="subject specific" data-kind="specific" id="disciplina-9">
+      <summary>
+        <span class="subject-index">09</span>
+        <span class="subject-summary"><strong>Noções de Direito Penal</strong><small>Conhecimentos específicos</small></span>
+        <span class="subject-count">42 tópicos</span>
+        <span class="subject-toggle" aria-hidden="true">+</span>
+      </summary>
+      <div class="subject-body"><section class="topic-group ">
+          <div class="topic-group__head"><h4>Conteúdo de referência do levantamento</h4><span class="topic-label topic-label--reference">Referência de conteúdo</span></div>
+          <ul class="topic-list"><li>Princípios do Direito Penal</li><li>Aplicação da lei penal</li><li>Teoria do crime</li><li>Imputabilidade penal</li><li>Concurso de pessoas</li><li>Extinção da punibilidade</li><li>Crimes contra a Administração Pública</li></ul>
+        </section><section class="topic-group ">
+          <div class="topic-group__head"><h4>Detalhamento dos assuntos</h4><span class="topic-label topic-label--reference">Referência de conteúdo</span></div>
+          <ul class="topic-list"><li>Fato típico</li><li>Conduta</li><li>Resultado</li><li>Nexo causal</li><li>Tipicidade</li><li>Dolo</li><li>Culpa</li><li>Crime consumado</li><li>Tentativa</li><li>Desistência voluntária</li><li>Arrependimento eficaz</li><li>Erro de tipo</li><li>Erro de proibição</li><li>Excludentes de ilicitude</li><li>Culpabilidade</li><li>Concurso de pessoas</li><li>Prescrição</li><li>Decadência</li><li>Perempção</li><li>Anistia</li><li>Graça</li><li>Indulto</li><li>Perdão judicial</li></ul>
+        </section><section class="topic-group ">
+          <div class="topic-group__head"><h4>Crimes contra a Administração Pública</h4><span class="topic-label topic-label--reference">Referência de conteúdo</span></div>
+          <ul class="topic-list"><li>Peculato</li><li>Concussão</li><li>Corrupção passiva</li><li>Corrupção ativa</li><li>Prevaricação</li><li>Advocacia administrativa</li><li>Condescendência criminosa</li><li>Violação de sigilo funcional</li><li>Resistência</li><li>Desobediência</li><li>Desacato</li><li>Tráfico de influência</li></ul>
+        </section></div>
+    </details><details class="subject specific" data-kind="specific" id="disciplina-10">
+      <summary>
+        <span class="subject-index">10</span>
+        <span class="subject-summary"><strong>Noções de Direito Processual Penal</strong><small>Conhecimentos específicos</small></span>
+        <span class="subject-count">33 tópicos</span>
+        <span class="subject-toggle" aria-hidden="true">+</span>
+      </summary>
+      <div class="subject-body"><section class="topic-group ">
+          <div class="topic-group__head"><h4>Conteúdo de referência do levantamento</h4><span class="topic-label topic-label--reference">Referência de conteúdo</span></div>
+          <ul class="topic-list"><li>Princípios do Processo Penal</li><li>Inquérito policial</li><li>Ação penal</li><li>Sujeitos da relação processual</li><li>Prisão</li><li>Medidas cautelares</li><li>Liberdade provisória</li><li>Citações</li><li>Intimações</li></ul>
+        </section><section class="topic-group ">
+          <div class="topic-group__head"><h4>Detalhamento dos assuntos</h4><span class="topic-label topic-label--reference">Referência de conteúdo</span></div>
+          <ul class="topic-list"><li>Inquérito policial</li><li>Arquivamento</li><li>Ação penal pública</li><li>Ação penal privada</li><li>Renúncia</li><li>Perdão</li><li>Princípio da indivisibilidade</li><li>Juiz</li><li>Ministério Público</li><li>Acusado</li><li>Defensor</li><li>Assistente de acusação</li><li>Auxiliares da Justiça</li><li>Prisão em flagrante</li><li>Prisão preventiva</li><li>Prisão temporária</li><li>Audiência de custódia</li><li>Medidas cautelares diversas da prisão</li><li>Liberdade provisória</li><li>Habeas corpus</li><li>Citação pessoal</li><li>Citação por edital</li><li>Citação por hora certa</li><li>Intimações</li></ul>
+        </section></div>
+    </details><details class="subject specific" data-kind="specific" id="disciplina-11">
+      <summary>
+        <span class="subject-index">11</span>
+        <span class="subject-summary"><strong>Noções de Administração</strong><small>Conhecimentos específicos</small></span>
+        <span class="subject-count">36 tópicos</span>
+        <span class="subject-toggle" aria-hidden="true">+</span>
+      </summary>
+      <div class="subject-body"><section class="topic-group ">
+          <div class="topic-group__head"><h4>Conteúdo de referência do levantamento</h4><span class="topic-label topic-label--reference">Referência de conteúdo</span></div>
+          <ul class="topic-list"><li>Teorias da Administração</li><li>Abordagem clássica</li><li>Abordagem burocrática</li><li>Abordagem sistêmica</li><li>Evolução da Administração Pública no Brasil</li><li>Reformas administrativas</li><li>Nova Gestão Pública</li><li>Gestão pública e privada</li><li>Excelência nos serviços públicos</li><li>Gestão de pessoas</li><li>Equilíbrio organizacional</li><li>Gestão de desempenho</li><li>Gestão do conhecimento</li><li>Comportamento organizacional</li><li>Clima organizacional</li><li>Cultura organizacional</li><li>Gestão por competências</li><li>Liderança</li><li>Motivação</li><li>Satisfação no trabalho</li><li>Recrutamento</li><li>Seleção</li><li>Análise e descrição de cargos</li><li>Treinamento e desenvolvimento</li><li>Educação corporativa</li><li>Educação a distância</li><li>Qualidade de vida no trabalho</li><li>Planejamento estratégico</li><li>Definição de estratégias</li></ul>
+        </section><section class="topic-group topic-group--suggest">
+          <div class="topic-group__head"><h4>Complementos recomendados a partir de editais recentes</h4><span class="topic-label topic-label--suggest">Complemento sugerido</span></div>
+          <ul class="topic-list"><li>Indicadores de desempenho</li><li>Balanced Scorecard</li><li>Gestão de processos</li><li>Gestão de projetos</li><li>Tomada de decisões</li><li>Gestão documental</li><li>Atendimento ao público</li></ul>
+        </section></div>
+    </details></div></div>
+      <div class="no-results" id="noResults">Nenhuma matéria ou assunto corresponde à busca.</div>
+      <div class="callout"><strong>Como interpretar esta lista:</strong> os tópicos identificados como referência reproduzem o material histórico do edital de 2018 ou do levantamento-base. Os complementos aparecem separados e são sugestões de preparação, não exigências confirmadas. Editais de outros Ministérios Públicos podem servir de comparação, mas não substituem o programa do MPPE.</div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="fontes">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-index">06 / Fontes</div>
+        <div><h2 class="section-title">Consulte os documentos originais.</h2><p class="section-intro">As fontes oficiais são prioritárias para confirmar situação, legislação, valores e futuras etapas do certame. Cada informação deve ser relida no ato vigente antes de ser usada como definitiva.</p><div class="verify-note">Última verificação desta página: 30/11/2026</div></div>
+      </div>
+      <p class="sources-intro">Os links abaixo conduzem ao portal institucional, ao Diário Oficial, à legislação e ao Portal da Transparência. A consulta do Diário Oficial de 30 de novembro de 2026 foi usada como marco documental para a data-base desta página.</p>
+      <div class="sources-grid"><article class="source-item">
+  <span class="source-code">MPPE</span>
+  <div class="source-copy"><h3>Portal institucional do MPPE</h3><p>Notícias, comunicados institucionais e publicações do órgão.</p><a href="https://www.mppe.mp.br/" target="_blank" rel="noopener noreferrer">Consultar fonte <span aria-hidden="true">↗</span></a></div>
+</article><article class="source-item">
+  <span class="source-code">DOE</span>
+  <div class="source-copy"><h3>Diário Oficial Eletrônico do MPPE</h3><p>Canal primário para portarias, editais, retificações e atos da Procuradoria-Geral de Justiça.</p><a href="https://portal.mppe.mp.br/pt/diario-oficial" target="_blank" rel="noopener noreferrer">Consultar fonte <span aria-hidden="true">↗</span></a></div>
+</article><article class="source-item">
+  <span class="source-code">31 AGO</span>
+  <div class="source-copy"><h3>Portaria PGJ nº 2.940/2026</h3><p>Ato de constituição da comissão do concurso de Analista e Técnico Ministerial, publicado em 31/08/2026.</p><a href="https://portal.mppe.mp.br/documents/20121/2291579/MPPE%2B31.08.2026%2BEdicao%2B1997.pdf/6710a684-8d0d-d3bc-88ac-43cc16f52d81?download=true&amp;t=1787955884556&amp;version=1.0" target="_blank" rel="noopener noreferrer">Consultar fonte <span aria-hidden="true">↗</span></a></div>
+</article><article class="source-item">
+  <span class="source-code">30 NOV</span>
+  <div class="source-copy"><h3>Diário Oficial nº 2056 — 30/11/2026</h3><p>Edição consultada para verificar os atos publicados até a data de referência desta página.</p><a href="https://cao.mppe.mp.br/documents/d/guest/diariooficialmppe-edicao-num2056-2026-11-30?download=true" target="_blank" rel="noopener noreferrer">Consultar fonte <span aria-hidden="true">↗</span></a></div>
+</article><article class="source-item">
+  <span class="source-code">LEI</span>
+  <div class="source-copy"><h3>Lei nº 12.956/2005 — quadro de pessoal</h3><p>Base legal da carreira, dos requisitos de escolaridade e da jornada de 30 horas semanais.</p><a href="https://portal.mppe.mp.br/documents/20121/71836/1_Lei_n._12.956.2005.pdf/9c1e768b-73e4-7f4b-cc55-310eeac91989?download=true&amp;t=1675886101346&amp;version=1.2" target="_blank" rel="noopener noreferrer">Consultar fonte <span aria-hidden="true">↗</span></a></div>
+</article><article class="source-item">
+  <span class="source-code">LEI</span>
+  <div class="source-copy"><h3>Leis estaduais nº 19.255/2026 e nº 19.275/2026</h3><p>Alterações recentes no plano de cargos e vencimentos e criação de cargos efetivos. Consulte a legislação estadual pelo número da lei.</p><a href="https://legis.alepe.pe.gov.br/" target="_blank" rel="noopener noreferrer">Consultar fonte <span aria-hidden="true">↗</span></a></div>
+</article><article class="source-item">
+  <span class="source-code">R$</span>
+  <div class="source-copy"><h3>Portaria PGJ nº 2.305/2026 — auxílio-alimentação</h3><p>Fixou o valor mensal de R$ 2.296,50, com efeitos financeiros a partir de 01/07/2026.</p><a href="https://portal.mppe.mp.br/documents/d/guest/diariooficialmppe-edicao-num1963-2026-07-10-3-?download=true#page=2" target="_blank" rel="noopener noreferrer">Consultar fonte <span aria-hidden="true">↗</span></a></div>
+</article><article class="source-item">
+  <span class="source-code">SAÚDE</span>
+  <div class="source-copy"><h3>Resolução PGJ nº 13/2026 — auxílio-saúde</h3><p>Atualizou as faixas de reembolso por idade e remuneração; a faixa de remuneração inicial prevê limite de R$ 946,86.</p><a href="https://portal.mppe.mp.br/documents/d/guest/diariooficialmppe-edicao-num1954-2026-06-19?download=true#page=1" target="_blank" rel="noopener noreferrer">Consultar fonte <span aria-hidden="true">↗</span></a></div>
+</article><article class="source-item">
+  <span class="source-code">2018</span>
+  <div class="source-copy"><h3>Edital MPPE nº 01/2018 e retificações</h3><p>Referência histórica para o conteúdo programático e para o requisito de escolaridade da Área Administrativa.</p><a href="https://cao.mppe.mp.br/documents/d/guest/mppe-30-10-2018-1?download=true#page=3" target="_blank" rel="noopener noreferrer">Consultar fonte <span aria-hidden="true">↗</span></a></div>
+</article><article class="source-item">
+  <span class="source-code">FCC</span>
+  <div class="source-copy"><h3>Registro de contratação da FCC em 2018</h3><p>Registro institucional relacionado à organização do concurso anterior.</p><a href="https://portal.mppe.mp.br/w/dispensa-peintegrado-n-0111-2018-cdd-dl-0057-mppe-" target="_blank" rel="noopener noreferrer">Consultar fonte <span aria-hidden="true">↗</span></a></div>
+</article><article class="source-item">
+  <span class="source-code">TRANSP.</span>
+  <div class="source-copy"><h3>Portal da Transparência — remuneração</h3><p>Consulta às informações remuneratórias e demonstrativos de pagamento dos servidores.</p><a href="https://transparencia.mppe.mp.br/pt/remuneracao-servidores-ativos" target="_blank" rel="noopener noreferrer">Consultar fonte <span aria-hidden="true">↗</span></a></div>
+</article><article class="source-item">
+  <span class="source-code">JORNADA</span>
+  <div class="source-copy"><h3>Regra interna de jornada — 2015/2016</h3><p>Registra jornada regular de seis horas por dia e turnos de referência das 8h às 14h e das 12h às 18h.</p><a href="https://portal.mppe.mp.br/documents/d/guest/mppe-03-10-2015-1?download=true#page=2" target="_blank" rel="noopener noreferrer">Consultar fonte <span aria-hidden="true">↗</span></a></div>
+</article></div>
+      <div class="comparative-note"><strong>Referências comparativas de estudo:</strong> editais MPCE 2025 — Técnico Ministerial; MPES 2026 — Agente de Apoio Administrativo; MPRJ 2025 — Técnico do Ministério Público, Área Administrativa. São materiais para comparação de tendências de cobrança. Não substituem o edital do MPPE nem confirmam matérias para o próximo concurso.</div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer-inner"><div><div class="footer-brand">MPPE · Técnico Ministerial</div><p>Página informativa independente, sem vínculo institucional com o Ministério Público de Pernambuco. Conteúdo reunido para consulta pública e sujeito a atualização conforme a publicação de novos atos oficiais.</p></div><div class="footer-meta"><strong>Data-base: 30 de novembro de 2026</strong><br>Pré-edital · Área Administrativa<br>Consulte sempre o edital e as retificações oficiais.</div></div>
+</footer>
+<script>
+(() => {
+  const search = document.getElementById('subjectSearch');
+  const filterButtons = [...document.querySelectorAll('[data-filter]')];
+  const allSubjects = [...document.querySelectorAll('.subject')];
+  const basicGroup = document.getElementById('basicGroup');
+  const specificGroup = document.getElementById('specificGroup');
+  const noResults = document.getElementById('noResults');
+  const resultCount = document.getElementById('resultCount');
+  let activeFilter = 'all';
+  const normalize = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  function applyFilters(){
+    const term = normalize(search.value.trim());
+    let visible = 0;
+    allSubjects.forEach(subject => {
+      const matchesKind = activeFilter === 'all' || subject.dataset.kind === activeFilter;
+      const matchesTerm = !term || normalize(subject.textContent).includes(term);
+      const show = matchesKind && matchesTerm;
+      subject.hidden = !show;
+      if (show) visible++;
+    });
+    const visibleBasic = [...basicGroup.querySelectorAll('.subject')].some(el => !el.hidden);
+    const visibleSpecific = [...specificGroup.querySelectorAll('.subject')].some(el => !el.hidden);
+    basicGroup.hidden = !visibleBasic;
+    specificGroup.hidden = !visibleSpecific;
+    noResults.style.display = visible ? 'none' : 'block';
+    resultCount.textContent = visible + (visible === 1 ? ' disciplina' : ' disciplinas');
+  }
+  search.addEventListener('input', applyFilters);
+  filterButtons.forEach(button => button.addEventListener('click', () => {
+    activeFilter = button.dataset.filter;
+    filterButtons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+    applyFilters();
+  }));
+  const expandAll = document.getElementById('expandAll');
+  expandAll.addEventListener('click', () => {
+    const visibleSubjects = allSubjects.filter(el => !el.hidden);
+    const shouldOpen = visibleSubjects.some(el => !el.open);
+    visibleSubjects.forEach(el => { el.open = shouldOpen; });
+    expandAll.textContent = shouldOpen ? 'Recolher todas' : 'Expandir todas';
+  });
+
+  // Scroll progress and compact active-section indication. No cookies or user profiling.
+  const readingBar = document.getElementById('readingBar');
+  const navLinks = [...document.querySelectorAll('.main-nav a')];
+  function updateScrollUI(){
+    const doc = document.documentElement;
+    const max = doc.scrollHeight - doc.clientHeight;
+    readingBar.style.width = (max > 0 ? (doc.scrollTop / max) * 100 : 0) + '%';
+    let active = 'panorama';
+    for (const link of navLinks){
+      const section = document.querySelector(link.getAttribute('href'));
+      if (section && section.getBoundingClientRect().top <= 150) active = section.id;
+    }
+    navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + active));
+  }
+  window.addEventListener('scroll', updateScrollUI, {passive:true});
+  window.addEventListener('resize', updateScrollUI);
+  updateScrollUI();
+})();
+</script>
+</body>
+</html>
