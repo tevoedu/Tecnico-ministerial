@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b1220">
-<meta name="description" content="Painel independente de acompanhamento e preparação para MPPE Técnico Ministerial e ALRN Técnico Legislativo.">
+<meta name="description" content="Painel independente de acompanhamento dos concursos MPPE Técnico Ministerial e ALRN Técnico Legislativo, com plano individual de estudos para o MPPE.">
 <title>Dois concursos · Uma estratégia</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1069,6 +1069,54 @@ body{
 }
 </style>
 
+
+<style id="personal-mppe-study-plan">
+#ciclo-mppe{margin-top:46px;padding:27px;border:1px solid #d7c9b3;border-radius:20px;background:linear-gradient(140deg,#fbf4e7,#f2e5d1);box-shadow:0 15px 34px rgba(29,43,49,.1);position:relative;overflow:hidden}
+#ciclo-mppe:before{content:"";position:absolute;right:-90px;top:-105px;width:245px;height:245px;border:1px dashed rgba(35,87,100,.2);border-radius:50%;box-shadow:0 0 0 18px rgba(35,87,100,.035),0 0 0 38px rgba(35,87,100,.025);pointer-events:none}
+.personal-plan-heading{display:flex;justify-content:space-between;gap:22px;align-items:flex-start;position:relative;z-index:1}
+.personal-kicker{font:9px var(--mono);letter-spacing:.13em;color:#966c3d;text-transform:uppercase}
+.personal-plan-heading h3{font:500 clamp(27px,3.4vw,39px)/1.08 var(--serif);color:#172f43;margin:10px 0 8px;max-width:780px}
+.personal-plan-heading p{font-size:12px;color:#5f6b70;line-height:1.7;max-width:780px;margin:0}
+.personal-stamp{flex:0 0 auto;padding:11px 13px;background:#f8e8c9;border:1px dashed #c8a975;color:#795b34;text-align:center;font:8px/1.55 var(--mono);letter-spacing:.08em;transform:rotate(4deg);box-shadow:3px 5px 10px rgba(30,40,48,.09)}
+.personal-metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:23px 0 14px;position:relative;z-index:1}
+.personal-metric{padding:15px;background:#fffaf0;border:1px solid #e0d1b7;border-radius:13px;min-width:0}
+.personal-metric .metric-label{display:block;font:8px var(--mono);letter-spacing:.1em;color:#8d6b41}
+.personal-metric strong{display:block;margin:6px 0 3px;font:600 31px/1 var(--serif);color:#1b3d4d}
+.personal-metric small{display:block;color:#657178;font-size:10px;line-height:1.45}
+.personal-routine-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin-top:12px;position:relative;z-index:1}
+.personal-note{padding:17px 18px;background:#fffdf7;border:1px solid #e0d4c2;border-radius:13px;box-shadow:0 5px 14px rgba(36,48,52,.045)}
+.personal-number{display:block;font:8px var(--mono);letter-spacing:.1em;color:#a06e43}
+.personal-note h4{font:500 19px/1.17 var(--serif);color:#1c3547;margin:8px 0 8px}
+.personal-note ul{margin:0;padding-left:17px;display:grid;gap:5px}
+.personal-note li,.personal-note p{font-size:10.5px;line-height:1.6;color:#5e6b72;margin:0}
+.personal-note li::marker{color:#bd8b4e}
+.personal-start{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:13px 0;padding:13px 15px;background:#1d3b4d;color:#fff8ec;border-radius:12px;position:relative;z-index:1}
+.personal-start span{display:block;font:8px var(--mono);color:#e5c18e;letter-spacing:.08em}
+.personal-start strong{display:block;font-size:11px;margin-top:5px;color:#fff}
+.personal-current,.personal-queue{margin-top:15px;padding:18px;background:rgba(255,250,240,.78);border:1px dashed #d1bd9c;border-radius:14px;position:relative;z-index:1}
+.personal-subhead h4{margin:5px 0 5px;font:500 22px var(--serif);color:#1b3546}
+.personal-subhead p{margin:0;color:#66727a;font-size:10px;line-height:1.55}
+.current-subjects{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.current-subjects span{display:flex;flex-direction:column;justify-content:space-between;gap:8px;padding:11px;background:#fffdf7;border:1px solid #e1d6c5;border-radius:9px;font-size:10px;font-weight:800;color:#274252}
+.current-subjects b{font:8px var(--mono);color:#8f6840;font-weight:500}
+.personal-small{font-size:9px;color:#68747a;line-height:1.6;margin:10px 0 0}
+.queue-list{list-style:none;padding:0;margin:13px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:7px 10px;counter-reset:queue}
+.queue-list li{display:grid;grid-template-columns:27px 1fr auto;align-items:center;gap:8px;padding:9px 10px;background:#fffdf7;border:1px solid #e3d8c7;border-radius:9px;min-width:0}
+.queue-rank{display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:#f1e2c8;color:#845e34;font:9px var(--mono)}
+.queue-name{font-size:10px;font-weight:800;color:#324b5b;min-width:0}
+.queue-list b{font:8px var(--mono);color:#8b6944;white-space:nowrap}
+.personal-bottom-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:13px;position:relative;z-index:1}
+.compact-note h4{margin-bottom:6px}
+.compact-note p+p{margin-top:7px}
+.question-breakdown{margin-top:10px;border-top:1px dashed #ddd0bc;padding-top:8px}
+.question-breakdown summary{cursor:pointer;color:#8a6439;font-size:9px;font-weight:800}
+.question-breakdown ul{margin-top:8px;columns:2;display:block}
+.question-breakdown li{break-inside:avoid;margin-bottom:3px;font-size:9px}
+.personal-disclaimer{margin:13px 0 0;color:#6f777a;font-size:9px;line-height:1.6;position:relative;z-index:1}
+@media(max-width:900px){.personal-metrics{grid-template-columns:repeat(2,1fr)}.personal-routine-grid{grid-template-columns:1fr 1fr}.current-subjects{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:740px){#ciclo-mppe{padding:17px;margin-top:30px}.personal-plan-heading{display:block}.personal-stamp{display:inline-block;margin-top:12px}.personal-routine-grid,.personal-bottom-grid{grid-template-columns:1fr}.personal-start{grid-template-columns:1fr}.current-subjects{grid-template-columns:1fr 1fr}.queue-list{grid-template-columns:1fr}.personal-metrics{gap:7px}.personal-metric{padding:12px}.personal-metric strong{font-size:27px}.queue-list li{grid-template-columns:27px 1fr auto}}
+</style>
+
 </head>
 <body>
 <div class="topline"></div><div class="progress"><span id="progressBar"></span></div>
@@ -1077,7 +1125,7 @@ body{
   <div class="wrap nav">
     <a class="brand" href="#inicio"><span class="logo">C</span><span><strong>Caderno de Concursos</strong><small>painel · 2026/27</small></span></a>
     <nav class="navlinks" id="navlinks" aria-label="Navegação">
-      <a href="#painel">Panorama</a><a href="#contagem">Contagem</a><a href="#comparativo">Comparação</a><a href="#atribuicoes">Atribuições</a><a href="#situacao">Situação</a><a href="#escolaridade">Escolaridade</a><a href="#salarios">Salários</a><a href="#provas">Provas</a><a href="#plano">Plano</a><a href="#materias">Matérias</a><a href="#fontes">Fontes</a>
+      <a href="#painel">Panorama</a><a href="#contagem">Contagem</a><a href="#comparativo">Comparação</a><a href="#atribuicoes">Atribuições</a><a href="#situacao">Situação</a><a href="#escolaridade">Escolaridade</a><a href="#salarios">Salários</a><a href="#provas">Provas</a><a href="#plano">Plano</a><a href="#ciclo-mppe">Meu ciclo</a><a href="#materias">Matérias</a><a href="#fontes">Fontes</a>
     </nav>
     <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
   </div>
@@ -1093,7 +1141,7 @@ body{
       <div class="hero-meta">
         <span class="pill">MPPE · Técnico Ministerial</span>
         <span class="pill">ALRN · Técnico Legislativo</span>
-        <span class="pill">Base documental · 04 dez 2026</span>
+        <span class="pill">Base documental · 07 dez 2026</span>
       </div>
       <div class="actions">
         <a class="btn gold" href="#contagem">Ver contagem ↓</a>
@@ -1118,7 +1166,7 @@ body{
 <section class="facts" id="painel">
   <div class="wrap">
     <div class="factbar">
-      <div class="fact"><small>MPPE · etapa</small><strong>FGV</strong><span>banca escolhida · contrato pendente</span></div>
+      <div class="fact"><small>MPPE · etapa</small><strong>FGV</strong><span>escolha formalizada no DOE · contrato pendente</span></div>
       <div class="fact"><small>MPPE · jornada</small><strong>30 h</strong><span>referência da carreira</span></div>
       <div class="fact"><small>ALRN · estágio</small><strong>GT</strong><span>revisão do quadro em andamento</span></div>
       <div class="fact"><small>ALRN · jornada</small><strong>40 h</strong><span>referência do edital 2022</span></div>
@@ -1137,7 +1185,7 @@ body{
       <article class="countdown-card mppe-count">
         <div class="countdown-card-head">
           <div><span class="count-kicker">Pernambuco · Ministério Público</span><h3>MPPE · Técnico Ministerial</h3></div>
-          <span class="count-status">Confiança média</span>
+          <span class="count-status">Confiança média-baixa</span>
         </div>
         <div class="clock-grid" id="mppeCounter">
           <div class="clock-unit"><strong data-unit="months">--</strong><span>meses</span></div>
@@ -1147,7 +1195,7 @@ body{
           <div class="clock-unit"><strong data-unit="seconds">--</strong><span>segundos</span></div>
         </div>
         <div class="countdown-footer"><span>Referência central da janela</span><strong id="mppeTarget">Junho de 2027</strong></div>
-        <p class="countdown-disclaimer">Janela de planejamento: abril–julho/2027 · cenário antecipado: abril · faixa central: maio–junho. Referência visual: 1º de junho de 2027; não é data oficial.</p>
+        <p class="countdown-disclaimer">Janela de planejamento: abril–julho/2027 · referência visual central: 1º de junho de 2027. Não é data oficial. Em 07/12/2026, a contratação da FGV ainda não estava concluída; o MPPE informou que a elaboração do edital começa após a assinatura.</p>
       </article>
       <article class="countdown-card alrn-count">
         <div class="countdown-card-head">
@@ -1165,7 +1213,7 @@ body{
         <p class="countdown-disclaimer">Referência visual: 15 de janeiro de 2028, às 9h. A previsão do relatório é mensal, não diária.</p>
       </article>
     </div>
-    <div class="countdown-footnote"><strong>Importante:</strong> a data interna pode ser alterada no bloco <code>CONFIGURAÇÃO FÁCIL</code>, no início do JavaScript. Basta substituir o valor de <code>dataReferencia</code>; os cinco mostradores são atualizados automaticamente.</div>
+    <div class="countdown-footnote"><strong>Como ler:</strong> o cronômetro usa 1º de junho de 2027 apenas como referência de planejamento dentro da janela abril–julho/2027. A data da prova não foi publicada. Para mudar o marcador, edite <code>CONCURSOS.mppe.dataReferencia</code> no JavaScript.</div>
   </div>
 </section>
 
@@ -1222,13 +1270,14 @@ body{
   <div class="wrap">
     <div class="head"><div><div class="index">03 / situação</div><h2>Qual está mais perto de sair?</h2></div><p>O relatório-base coloca o MPPE uma etapa administrativa à frente; a ALRN ainda depende de uma cadeia maior de decisões.</p></div>
     <div class="status-grid">
-      <article class="status"><div class="status-head mp"><span class="tag green">Banca definida</span><h3>MPPE · FGV escolhida</h3><p>A comissão foi criada pela Portaria PGJ nº 2.940/2026. Em 04/12/2026, o MPPE anunciou a escolha da Fundação Getulio Vargas e autorizou a contratação por dispensa; a assinatura do contrato ainda estava pendente.</p></div>
+      <article class="status"><div class="status-head mp"><span class="tag green">Formalizada no DOE</span><h3>MPPE · FGV escolhida</h3><p>A comissão foi criada pela Portaria PGJ nº 2.940/2026. Em 04/12/2026, o MPPE autorizou a contratação da Fundação Getulio Vargas por dispensa. A escolha foi formalizada no Diário Oficial nº 2.061, publicado em 07/12/2026. Na atualização oficial, a assinatura do contrato ainda era aguardada; a elaboração do edital começa depois dela.</p></div>
       <div class="timeline">
         <div class="trow"><time>25/06/2026</time><div><strong>Lei nº 19.275/2026</strong><p>Cria 25 cargos de Técnico e 10 de Analista Ministerial.</p></div></div>
         <div class="trow"><time>28/08/2026</time><div><strong>Comissão constituída</strong><p>Portaria PGJ nº 2.940/2026.</p></div></div>
         <div class="trow"><time>19/11/2026</time><div><strong>Lei nº 19.349/2026</strong><p>Reorganiza os órgãos de apoio e o plano de cargos.</p></div></div>
         <div class="trow"><time>01–02/12/2026</time><div><strong>Implementação administrativa</strong><p>Portarias passam a aplicar a reorganização do quadro e dos órgãos de apoio.</p></div></div>
-        <div class="trow"><time>04/12/2026</time><div><strong>FGV escolhida</strong><p>Autorizada a contratação por dispensa, com valor global estimado de R$ 2,14 milhões. A assinatura do contrato é a próxima etapa.</p></div></div>
+        <div class="trow"><time>04/12/2026</time><div><strong>Autorização da contratação</strong><p>Dispensa autorizada para contratar a FGV, com valor global estimado de R$ 2,14 milhões.</p></div></div>
+        <div class="trow"><time>07/12/2026</time><div><strong>Formalização no DOE nº 2.061</strong><p>A edição do Diário Oficial registra a autorização e a escolha da FGV. Isso ainda não comprova que o contrato foi assinado.</p></div></div>
       </div><div class="status-bottom"><strong>Próximos gatilhos:</strong> assinatura do contrato, elaboração do edital, confirmação de vagas e publicação do cronograma.</div></article>
 
       <article class="status"><div class="status-head al"><span class="tag gold">Em estruturação</span><h3>ALRN · revisão do quadro</h3><p>Grupo de Trabalho estuda quantitativo, vagas remanescentes, habilitações e atribuições. Ele não é a comissão organizadora do concurso.</p></div>
@@ -1250,7 +1299,7 @@ body{
         <span>ALRN · estudos do quadro</span>
       </div>
     </div>
-    <div class="callout"><strong>Leitura prática:</strong> o MPPE avançou com a escolha da FGV. Para a prova, a janela de planejamento foi atualizada para abril–julho/2027, com referência central em maio–junho. A ALRN permanece com janeiro/2028 como mês central estimado. Nenhuma dessas datas é cronograma oficial.</div>
+    <div class="callout"><strong>Leitura prática · atualização em 07/12/2026:</strong> a escolha da FGV já foi formalizada no Diário Oficial, mas a assinatura do contrato ainda era aguardada. Depois dela começa a elaboração do edital. A janela de prova abril–julho/2027 e o marcador de 1º de junho continuam sendo estimativas de planejamento, não datas oficiais. A ALRN permanece com janeiro/2028 como mês central estimado.</div>
   </div>
 </section>
 
@@ -1319,9 +1368,9 @@ body{
 
 <section class="section white" id="plano">
   <div class="wrap">
-    <div class="head"><div><div class="index">08 / plano</div><h2>Uma ordem de estudo para chegar pronto aos dois.</h2></div><p>O MPPE merece mais espaço enquanto estiver mais avançado, sem deixar a ALRN morrer por falta de manutenção.</p></div>
+    <div class="head"><div><div class="index">08 / plano</div><h2>Uma estratégia para os dois concursos — e seu ciclo MPPE.</h2></div><p>O plano geral preserva a comparação com a ALRN. Logo abaixo, o seu protocolo individual detalha metas de Anki, questões, domingos alternados e a ordem de entrada das matérias do MPPE.</p></div>
     <div class="plan">
-      <aside class="planner"><div class="planner-sticker">SEU RITMO<br>DE ESTUDO</div><div class="planner-postmark">PLANEJAR<br>É AVANÇAR</div><div class="eyebrow">Planejador semanal</div><h3>Distribua suas horas.</h3><p>O site calcula a mesma proporção automaticamente. Altere o slider e veja a carga semanal por bloco.</p>
+      <aside class="planner"><div class="planner-sticker">DIVISÃO GERAL<br>ENTRE CONCURSOS</div><div class="planner-postmark">PLANEJAR<br>É AVANÇAR</div><div class="eyebrow">Planejador semanal</div><h3>Distribua horas entre os concursos.</h3><p>Simulador geral de divisão de horas entre MPPE e ALRN. Ele é apenas uma referência opcional e não substitui seu ciclo individual por metas, detalhado logo abaixo.</p>
         <div class="slider"><div class="slider-top"><span>Horas semanais</span><strong id="hoursValue">20 h</strong></div><input id="weeklyHours" type="range" min="10" max="40" value="20"><div class="alloc" id="allocation">
           <div class="alloc-row"><span>Português · comum</span><b data-pct="20">4 h</b><div class="bar"><i style="width:20%"></i></div></div>
           <div class="alloc-row"><span>Matemática/RLM · comum</span><b data-pct="25">5 h</b><div class="bar"><i style="width:25%"></i></div></div>
@@ -1336,6 +1385,89 @@ body{
         <article class="phase al"><div class="num">03</div><div><h4>Mantenha as específicas da ALRN.</h4><p>Estude aos poucos e aumente o ritmo quando houver relatório, autorização e comissão.</p><div class="chips"><span>Regimento</span><span>Constituição RN</span><span>História RN</span></div></div></article>
         <article class="phase"><div class="num">04</div><div><h4>Ajuste pela banca e pelo edital.</h4><p>Quando o órgão avançar, reduza a teoria ampla e aumente questões, lei seca e simulados específicos.</p><div class="chips"><span>Questões</span><span>Simulados</span><span>Revisão</span></div></div></article>
       </div>
+    </div>
+
+    <div class="personal-plan" id="ciclo-mppe">
+      <div class="personal-plan-heading">
+        <div>
+          <span class="personal-kicker">PLANO INDIVIDUAL · MPPE 2027 · TÉCNICO MINISTERIAL / ÁREA ADMINISTRATIVA</span>
+          <h3>Seu ciclo de execução: metas por quantidade, não por horas.</h3>
+          <p>Rotina baseada no método que você definiu: Anki como caderno de revisão e consolidação, questões FGV como eixo de treino e cartões de erro apenas quando acrescentarem algo.</p>
+        </div>
+        <span class="personal-stamp">REVISADO<br>07 DEZ 2026</span>
+      </div>
+
+      <div class="personal-metrics">
+        <article class="personal-metric"><span class="metric-label">NOVOS CARTÕES</span><strong>28</strong><small>por dia de estudo · 7 em cada uma de 4 matérias</small></article>
+        <article class="personal-metric"><span class="metric-label">QUESTÕES</span><strong>30</strong><small>por dia · 15 de cada uma de 2 matérias</small></article>
+        <article class="personal-metric"><span class="metric-label">INVENTÁRIO ANKI</span><strong>2.848</strong><small>cartões novos principais contabilizados</small></article>
+        <article class="personal-metric"><span class="metric-label">BANCO DE QUESTÕES</span><strong>2.623</strong><small>total principal informado · 82 extras reservadas</small></article>
+      </div>
+
+      <div class="personal-routine-grid">
+        <article class="personal-note">
+          <span class="personal-number">01 · SEGUNDA A SÁBADO</span>
+          <h4>Rotina normal</h4>
+          <ul><li><strong>28 cartões novos</strong>: 7 por matéria em 4 matérias rotativas.</li><li><strong>30 questões</strong>: 15 de cada uma de 2 matérias.</li><li>Manter as revisões normais do Anki, incluindo os cartões vermelhos e verdes, e o sistema de revisão espaçada do banco de questões.</li></ul>
+        </article>
+        <article class="personal-note">
+          <span class="personal-number">02 · DOMINGOS ALTERNADOS</span>
+          <h4>Um domingo de estudo, outro de pausa</h4>
+          <ul><li><strong>Domingo de estudo:</strong> 28 cartões novos; sem bloco de questões.</li><li><strong>Domingo de descanso:</strong> sem cartões novos e sem questões.</li><li>A alternância mantém uma média próxima de 6,5 dias de novos cartões por semana.</li></ul>
+        </article>
+        <article class="personal-note">
+          <span class="personal-number">03 · CADERNO DE ERROS</span>
+          <h4>Cartões extras só quando fizer sentido</h4>
+          <ul><li>Até <strong>5 cartões adicionais por dia</strong>, quando houver erro ou dúvida que mereça virar revisão.</li><li>Antes de criar, analisar a questão e entender o conceito.</li><li>Fundir erros parecidos e evitar cartões duplicados ou desnecessários.</li></ul>
+        </article>
+      </div>
+
+      <div class="personal-start">
+        <div><span>INÍCIO DAS QUESTÕES</span><strong>07/12/2026 · segunda-feira</strong></div>
+        <div><span>INÍCIO DOS NOVOS CARTÕES</span><strong>08/12/2026 · terça-feira</strong></div>
+        <div><span>MÉTODO</span><strong>Questões + Anki + revisões</strong></div>
+      </div>
+
+      <div class="personal-current">
+        <div class="personal-subhead"><span class="personal-kicker">FRENTE ATUAL</span><h4>As quatro matérias que já estão em andamento.</h4></div>
+        <div class="current-subjects">
+          <span>Administração <b>497 cartões</b></span>
+          <span>Português <b>296 cartões</b></span>
+          <span>Direito Administrativo <b>320 cartões</b></span>
+          <span>Informática <b>33 cartões restantes no lote atual</b></span>
+        </div>
+        <p class="personal-small">Ao terminar esse lote de Informática, manter questões e reforço dos pontos fracos; não reiniciar o curso inteiro.</p>
+      </div>
+
+      <div class="personal-queue">
+        <div class="personal-subhead"><span class="personal-kicker">FILA DE ENTRADA · ANKI</span><h4>Ordem estratégica das próximas matérias.</h4><p>Quando uma das quatro frentes atuais for concluída, a próxima disciplina entra no ciclo. Esta é uma ordem de prioridade de estudo, não uma ordem oficial de pesos do futuro edital.</p></div>
+        <ol class="queue-list">
+          <li><span class="queue-rank">01</span><span class="queue-name">Direito Constitucional</span><b>535 cartões</b></li>
+          <li><span class="queue-rank">02</span><span class="queue-name">Legislação Aplicada ao MPPE</span><b>45 cartões</b></li>
+          <li><span class="queue-rank">03</span><span class="queue-name">Regime Jurídico dos Funcionários Públicos</span><b>28 cartões</b></li>
+          <li><span class="queue-rank">04</span><span class="queue-name">Direito Penal</span><b>374 cartões</b></li>
+          <li><span class="queue-rank">05</span><span class="queue-name">Direito Civil</span><b>361 cartões</b></li>
+          <li><span class="queue-rank">06</span><span class="queue-name">Direito Processual Penal</span><b>201 cartões</b></li>
+          <li><span class="queue-rank">07</span><span class="queue-name">Arquivologia</span><b>123 cartões</b></li>
+          <li><span class="queue-rank">08</span><span class="queue-name">Ética</span><b>68 cartões</b></li>
+        </ol>
+      </div>
+
+      <div class="personal-bottom-grid">
+        <article class="personal-note compact-note">
+          <span class="personal-number">FORA DO ANKI PRINCIPAL</span>
+          <h4>Matérias tratadas por questões</h4>
+          <p><strong>Matemática/RLM:</strong> 291 questões, sem deck de novos cartões.</p>
+          <p><strong>Processo Civil:</strong> 197 questões FGV + caderno de erros. O deck completo de aproximadamente 814 cartões fica fora do plano, conforme a decisão estratégica.</p>
+        </article>
+        <article class="personal-note compact-note">
+          <span class="personal-number">CONFERÊNCIA DE QUANTIDADES</span>
+          <h4>Banco de questões</h4>
+          <p>O total informado é de <strong>2.623 questões principais</strong>. A soma dos quantitativos por disciplina listados no controle atual chega a <strong>2.613</strong>; há uma diferença de 10 para conferir. As <strong>82 questões extras</strong> ficam reservadas para a etapa final.</p>
+          <details class="question-breakdown"><summary>Ver a distribuição por disciplina</summary><ul><li>Português — 358</li><li>Matemática/Raciocínio Lógico — 291</li><li>Informática — 237</li><li>Processo Penal — 214</li><li>Processo Civil — 197</li><li>Direito Penal — 291</li><li>Direito Constitucional — 196</li><li>Direito Civil — 120</li><li>Direito Administrativo — 257</li><li>Administração Geral — 349</li><li>Redação e Arquivologia — 103</li></ul></details>
+        </article>
+      </div>
+      <p class="personal-disclaimer">A fila e as metas registram seu plano de preparação atual. O edital do MPPE ainda não foi publicado; o conteúdo definitivo, pesos e eventuais mudanças serão ajustados quando houver documento oficial.</p>
     </div>
   </div>
 </section>
@@ -1414,7 +1546,8 @@ body{
     <div class="head"><div><div class="index">10 / fontes</div><h2>Base documental e limites da previsão.</h2></div><p>O painel diferencia fatos oficiais, referências históricas e estimativas. A contagem regressiva é deliberadamente apresentada como planejamento.</p></div>
     <div class="source-grid">
       <div class="source"><h3>MPPE</h3><div class="links">
-        <a class="link" target="_blank" rel="noopener" href="https://portal.mppe.mp.br/w/mppe-escolhe-a-fgv-como-banca-organizadora-do-concurso-p%C3%BAblico-que-ser%C3%A1-lan%C3%A7ado"><span class="code">FGV</span><span class="copy"><strong>Notícia oficial: FGV escolhida</strong><small>Comunicado do MPPE de 04/12/2026 sobre a banca e as próximas etapas.</small></span></a>
+        <a class="link" target="_blank" rel="noopener" href="https://portal.mppe.mp.br/w/mppe-escolhe-a-fgv-como-banca-organizadora-do-concurso-p%C3%BAblico-que-ser%C3%A1-lan%C3%A7ado"><span class="code">FGV</span><span class="copy"><strong>Notícia oficial: FGV escolhida</strong><small>Comunicado de 04/12/2026: a elaboração do edital começa após a conclusão da contratação.</small></span></a>
+        <a class="link" target="_blank" rel="noopener" href="https://portal.mppe.mp.br/documents/d/guest/diariooficialmppe-edicao-num2061-2026-12-07?download=true#page=18"><span class="code">DOE</span><span class="copy"><strong>Diário Oficial nº 2.061 · 07/12/2026</strong><small>Na página 18, autorização da dispensa para contratar a FGV, no valor estimado de R$ 2,14 milhões.</small></span></a>
         <a class="link" target="_blank" rel="noopener" href="https://portal.mppe.mp.br/pt/diario-oficial"><span class="code">DOE</span><span class="copy"><strong>Diário Oficial do MPPE</strong><small>Acompanhar a publicação dos atos de contratação, edital e cronograma.</small></span></a>
         <a class="link" target="_blank" rel="noopener" href="https://cao.mppe.mp.br/documents/d/guest/mppe-30-10-2018-1?download=true#page=3"><span class="code">2018</span><span class="copy"><strong>Edital MPPE nº 01/2018</strong><small>Requisitos, conteúdo programático e regras da seleção anterior.</small></span></a>
         <a class="link" target="_blank" rel="noopener" href="https://portal.mppe.mp.br/documents/20121/71836/1_Lei_n._12.956.2005.pdf/9c1e768b-73e4-7f4b-cc55-310eeac91989?download=true&t=1675886101346&version=1.2"><span class="code">LEI</span><span class="copy"><strong>Lei nº 12.956/2005</strong><small>Quadro de pessoal, carreira e jornada do MPPE.</small></span></a>
@@ -1434,12 +1567,12 @@ body{
         <a class="link" target="_blank" rel="noopener" href="https://www.al.rn.leg.br/"><span class="code">ALRN</span><span class="copy"><strong>Portal da Assembleia</strong><small>Notícias, legislação e documentos institucionais.</small></span></a>
       </div></div>
     </div>
-    <div class="callout"><strong>Nota de precisão · revisão em 04/12/2026:</strong> a escolha da FGV e a autorização de contratação são fatos anunciados pelo MPPE; a assinatura do contrato, o edital e a data da prova ainda não estavam confirmados. A estimativa de prova para abril–julho/2027 (referência central: maio–junho) é uma projeção de planejamento, não um compromisso do órgão. O cronômetro usa 1º de junho de 2027 apenas como ponto visual dentro dessa janela.</div>
+    <div class="callout"><strong>Nota de precisão · revisão em 07/12/2026:</strong> o MPPE formalizou a escolha da FGV no Diário Oficial nº 2.061, publicado em 07/12. O ato de 04/12 autorizou a dispensa de licitação, mas a notícia institucional informa que a assinatura do contrato ainda ocorreria nos próximos dias e que a elaboração do edital começa após a contratação. Não há data oficial de edital ou prova. O cronômetro mantém 1º de junho de 2027 como marcador visual dentro de uma janela estimada de abril–julho/2027.</div>
   </div>
 </section>
 </main>
 
-<footer class="footer"><div class="wrap footer-inner"><div><strong>Dois concursos · Uma estratégia</strong><p>Painel independente de acompanhamento e estudo. Não vinculado ao MPPE ou à ALRN.</p></div><div class="meta">DATA-BASE<br><strong>04 DEZ 2026</strong><br>PRÉ-EDITAL</div></div></footer>
+<footer class="footer"><div class="wrap footer-inner"><div><strong>Dois concursos · Uma estratégia</strong><p>Painel independente de acompanhamento e estudo. Não vinculado ao MPPE ou à ALRN.</p></div><div class="meta">DATA-BASE<br><strong>07 DEZ 2026</strong><br>PRÉ-EDITAL</div></div></footer>
 
 <button class="backtop" id="backtop" aria-label="Voltar ao topo">↑</button>
 
